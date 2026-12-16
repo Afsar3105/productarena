@@ -1,0 +1,456 @@
+
+.page {
+    min-height: 100vh;
+    padding: 38px 48px 64px;
+    background: #08111f;
+    color: #f1f5f9;
+  }
+  
+  .backLink {
+    display: inline-block;
+    margin-bottom: 27px;
+    color: #91a9c3;
+    font-size: 13px;
+    text-decoration: none;
+  }
+  
+  .backLink:hover {
+    color: #ffffff;
+  }
+  
+  .eyebrow {
+    margin-bottom: 18px;
+    color: #65b5ef;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+  }
+  
+  .profileHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 26px;
+    border: 1px solid #1c3047;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #101f32, #0c192a);
+  }
+  
+  .identity {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+  }
+  
+  .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+    border: 1px solid #315b7d;
+    border-radius: 17px;
+    background: #16344e;
+    color: #9bd3fa;
+    font-size: 25px;
+    font-weight: 700;
+  }
+  
+  .identity h1 {
+    margin: 0;
+    font-size: 27px;
+    letter-spacing: -0.7px;
+  }
+  
+  .identity p {
+    margin: 7px 0;
+    color: #9aacc0;
+    font-size: 13px;
+  }
+  
+  .accountId {
+    display: block;
+    overflow-wrap: anywhere;
+    color: #647f99;
+    font-size: 10px;
+  }
+  
+  .accountStatus {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 13px;
+    border: 1px solid #24513f;
+    border-radius: 20px;
+    background: #102d25;
+    color: #91d5ae;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  
+  .statusDot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #65c78b;
+  }
+  
+  .accountInfo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+  
+  .accountInfo > div {
+    padding: 18px 21px;
+    border: 1px solid #1c3047;
+    border-radius: 12px;
+    background: #0c192a;
+  }
+  
+  .accountInfo span,
+  .statCard > span {
+    display: block;
+    color: #91a4b9;
+    font-size: 12px;
+  }
+  
+  .accountInfo strong {
+    display: block;
+    margin-top: 9px;
+    color: #e8f0f8;
+    font-size: 13px;
+  }
+  
+  .sectionHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 34px 0 17px;
+  }
+  
+  .sectionHeading h2 {
+    margin: 0;
+    color: #f0f5fa;
+    font-size: 18px;
+  }
+  
+  .sectionHeading p {
+    margin: 7px 0 0;
+    color: #8195ac;
+    font-size: 12px;
+  }
+  
+  .statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+  }
+  
+  .statCard {
+    padding: 21px;
+    border: 1px solid #1c3047;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #101f32, #0c192a);
+  }
+  
+  .statCard > strong {
+    display: block;
+    margin-top: 13px;
+    color: #f4f8fc;
+    font-size: 31px;
+    font-weight: 700;
+  }
+  
+  .statCard > strong small {
+    margin-left: 3px;
+    color: #8195ac;
+    font-size: 13px;
+  }
+  
+  .statCard > small {
+    display: block;
+    margin-top: 5px;
+    color: #71869e;
+    font-size: 11px;
+  }
+  
+  .historySection {
+    margin-top: 37px;
+  }
+  
+  .historyLayout {
+    display: grid;
+    grid-template-columns: minmax(245px, 0.75fr) minmax(0, 1.8fr);
+    align-items: start;
+    gap: 18px;
+  }
+  
+  .interviewList {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  
+  .interviewItem {
+    width: 100%;
+    padding: 18px;
+    border: 1px solid #1c3047;
+    border-radius: 12px;
+    background: #0c192a;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .interviewItem:hover {
+    border-color: #3b6488;
+    background: #102239;
+  }
+  
+  .selectedInterview {
+    border-color: #4c9bd3;
+    background: #112941;
+    box-shadow: inset 3px 0 #5aa9e6;
+  }
+  
+  .interviewTop {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .interviewTop span {
+    color: #8198af;
+    font-size: 10px;
+  }
+  
+  .interviewTop strong {
+    color: #a8d8b8;
+    font-size: 12px;
+  }
+  
+  .interviewItem h3 {
+    margin: 13px 0 9px;
+    color: #e5edf6;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  
+  .interviewItem > small {
+    color: #758ba3;
+    font-size: 10px;
+  }
+  
+  .feedbackPanel {
+    min-width: 0;
+    padding: 25px;
+    border: 1px solid #1c3047;
+    border-radius: 14px;
+    background: #0c192a;
+  }
+  
+  .feedbackHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 23px;
+    border-bottom: 1px solid #20344a;
+  }
+  
+  .feedbackHeader > div:first-child > span {
+    color: #65b5ef;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+  }
+  
+  .feedbackHeader h2 {
+    margin: 9px 0 0;
+    color: #f1f5f9;
+    font-size: 19px;
+    line-height: 1.4;
+  }
+  
+  .scoreCircle {
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+    flex-shrink: 0;
+    color: #9bd5b2;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .scoreCircle small {
+    color: #8296aa;
+    font-size: 11px;
+  }
+  
+  .feedbackBlock {
+    margin-top: 25px;
+  }
+  
+  .feedbackBlock h3 {
+    margin: 0 0 12px;
+    color: #dce8f4;
+    font-size: 13px;
+    font-weight: 650;
+  }
+  
+  .feedbackBlock p {
+    margin: 0;
+    color: #9aadc1;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  
+  .feedbackGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  
+  .feedbackBlock ul {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin: 0;
+    padding-left: 18px;
+  }
+  
+  .feedbackBlock li {
+    padding-left: 3px;
+    color: #a7b8ca;
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  
+  .strengthList li::marker {
+    color: #70c99a;
+  }
+  
+  .improvementList li::marker {
+    color: #e5a46e;
+  }
+  
+  .nextStepsList li::marker {
+    color: #72b9ed;
+  }
+  
+  .categoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+  }
+  
+  .categoryItem {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  
+  .categoryTop {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+  }
+  
+  .categoryTop strong {
+    color: #c8d6e5;
+    font-size: 12px;
+    font-weight: 550;
+  }
+  
+  .categoryTop span {
+    color: #a8d6f5;
+    font-size: 12px;
+    font-weight: 650;
+  }
+  
+  .progressTrack {
+    height: 6px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #1b3046;
+  }
+  
+  .progressFill {
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #378ac4, #75c0ed);
+  }
+  
+  .categoryItem > p {
+    color: #8298ad;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+  
+  .emptyState,
+  .message,
+  .error {
+    padding: 38px 20px;
+    border: 1px solid #1c3047;
+    border-radius: 12px;
+    background: #0c192a;
+    color: #91a5ba;
+    font-size: 13px;
+    text-align: center;
+  }
+  
+  .error {
+    color: #f19b9b;
+  }
+  
+  @media (max-width: 950px) {
+    .page {
+      padding: 30px 24px 50px;
+    }
+  
+    .historyLayout {
+      grid-template-columns: 1fr;
+    }
+  
+    .interviewList {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 650px) {
+    .page {
+      padding: 24px 16px 40px;
+    }
+  
+    .profileHeader {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  
+    .identity h1 {
+      font-size: 22px;
+    }
+  
+    .accountInfo,
+    .statsGrid,
+    .feedbackGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .interviewList {
+      grid-template-columns: 1fr;
+    }
+  
+    .feedbackPanel {
+      padding: 19px;
+    }
+  }
+  

@@ -1,0 +1,346 @@
+
+.dashboard {
+    min-height: 100vh;
+    padding: 42px;
+    background: #08111f;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+  }
+  
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 42px;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+  }
+  
+  .brandIcon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #2788e8, #6959dc);
+    font-size: 21px;
+    font-weight: 800;
+  }
+  
+  .brandName {
+    font-size: 19px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+  }
+  
+  .brandSubtitle {
+    margin-top: 4px;
+    color: #8190a5;
+    font-size: 12px;
+  }
+  
+  .ownerBadge {
+    padding: 9px 14px;
+    border: 1px solid #25486a;
+    border-radius: 30px;
+    color: #79bfff;
+    background: #10243a;
+    font-size: 12px;
+    font-weight: 650;
+  }
+  
+  .heading {
+    margin-bottom: 28px;
+  }
+  
+  .eyebrow {
+    margin-bottom: 10px;
+    color: #62adf5;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 2px;
+  }
+  
+  .title {
+    font-size: clamp(27px, 4vw, 36px);
+    font-weight: 750;
+    letter-spacing: -1.2px;
+  }
+  
+  .subtitle {
+    margin-top: 10px;
+    color: #8d9bb0;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  .sectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 17px;
+  }
+  
+  .sectionTitle {
+    font-size: 17px;
+    font-weight: 700;
+  }
+  
+  .sectionDescription {
+    margin-top: 5px;
+    color: #8290a4;
+    font-size: 12px;
+  }
+  
+  .refreshButton {
+    padding: 10px 16px;
+    border: 1px solid #30445c;
+    border-radius: 9px;
+    background: #101d2e;
+    color: #d9e7f7;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .refreshButton:hover {
+    border-color: #5aa9e6;
+    background: #152b43;
+  }
+  
+  .refreshButton:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  
+  .metricsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+  }
+  
+  .metricCard {
+    position: relative;
+    overflow: hidden;
+    padding: 22px;
+    border: 1px solid #1d3047;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #101e30, #0c1727);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  
+  .metricCard:hover {
+    transform: translateY(-3px);
+    border-color: #355779;
+  }
+  
+  .metricTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .metricLabel {
+    color: #9aabc0;
+    font-size: 12px;
+    font-weight: 550;
+  }
+  
+  .metricIcon {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 17px;
+  }
+  
+  .blue {
+    background: #17375b;
+    color: #73baff;
+  }
+  
+  .purple {
+    background: #302653;
+    color: #b5a1ff;
+  }
+  
+  .green {
+    background: #173d36;
+    color: #65d8ad;
+  }
+  
+  .orange {
+    background: #493323;
+    color: #ffb66e;
+  }
+  
+  .metricValue {
+    margin-top: 22px;
+    font-size: 34px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    color: #f5f8ff;
+  }
+  
+  .metricFooter {
+    margin-top: 9px;
+    color: #8190a5;
+    font-size: 11px;
+  }
+  
+  .contentGrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+    margin-top: 28px;
+  }
+  
+  .panel {
+    min-height: 220px;
+    padding: 23px;
+    border: 1px solid #1d3047;
+    border-radius: 15px;
+    background: #0d1929;
+  }
+  
+  .panelTitle {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  
+  .panelSubtitle {
+    margin-top: 6px;
+    color: #8290a4;
+    font-size: 12px;
+  }
+  
+  .overviewStatus {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    padding: 16px;
+    border: 1px solid #1d493d;
+    border-radius: 11px;
+    background: #10271f;
+    color: #8ce0b9;
+    font-size: 13px;
+  }
+  
+  .statusDot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #55d69b;
+    box-shadow: 0 0 10px #55d69b80;
+  }
+  
+  .infoList {
+    display: grid;
+    gap: 17px;
+    margin-top: 25px;
+  }
+  
+  .infoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    color: #9aabc0;
+    font-size: 12px;
+  }
+  
+  .infoValue {
+    color: #e6edf7;
+    font-weight: 650;
+    text-align: right;
+  }
+  
+  .loading,
+  .error {
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 13px;
+  }
+  
+  .loading {
+    border: 1px solid #263b54;
+    background: #101e30;
+    color: #a9c8e8;
+  }
+  
+  .error {
+    border: 1px solid #633b42;
+    background: #2b171c;
+    color: #ff9eaa;
+  }
+  
+  .footer {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #1b2a3c;
+    color: #65758b;
+    font-size: 11px;
+    text-align: center;
+  }
+  
+  @media (max-width: 1050px) {
+    .metricsGrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 700px) {
+    .dashboard {
+      padding: 25px 17px;
+    }
+  
+    .topbar {
+      align-items: flex-start;
+    }
+  
+    .ownerBadge {
+      font-size: 10px;
+      white-space: nowrap;
+    }
+  
+    .contentGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .metricCard {
+      padding: 17px;
+    }
+  
+    .metricValue {
+      font-size: 29px;
+    }
+  }
+  
+  @media (max-width: 420px) {
+    .metricsGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .sectionHeader {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+  

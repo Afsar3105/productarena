@@ -1,0 +1,237 @@
+
+.feedbackPage {
+    min-height: 100vh;
+    padding: 40px 24px;
+    background: var(--dashboard-bg);
+    color: var(--text-primary);
+  }
+  
+  .feedbackContainer {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  .feedbackHeader {
+    margin-bottom: 28px;
+  }
+  
+  .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+  }
+  
+  .feedbackHeader h1 {
+    margin: 12px 0 8px;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 750;
+  }
+  
+  .feedbackHeader p,
+  .scoreSummary p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  
+  .scoreCard {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 28px;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    background: var(--card-bg);
+  }
+  
+  .scoreCircle {
+    display: flex;
+    flex: 0 0 130px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 130px;
+    height: 130px;
+    border: 8px solid var(--accent);
+    border-radius: 50%;
+  }
+  
+  .scoreCircle strong {
+    font-size: 38px;
+    line-height: 1;
+  }
+  
+  .scoreCircle span {
+    margin-top: 6px;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+  
+  .scoreSummary h2,
+  .feedbackSection h2,
+  .nextStepsCard h2 {
+    margin: 0 0 14px;
+    font-size: 19px;
+    font-weight: 700;
+  }
+  
+  .scoreSummary p {
+    margin: 0;
+  }
+  
+  .feedbackSection {
+    margin-top: 28px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background: var(--card-bg);
+  }
+  
+  .categoryGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  .categoryCard {
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+  }
+  
+  .categoryHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .categoryHeader h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 650;
+  }
+  
+  .categoryHeader strong {
+    color: var(--accent);
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  
+  .scoreTrack {
+    height: 7px;
+    margin: 14px 0;
+    overflow: hidden;
+    border-radius: 99px;
+    background: var(--dashboard-bg);
+  }
+  
+  .scoreFill {
+    height: 100%;
+    border-radius: inherit;
+    background: var(--accent);
+    transition: width 0.4s ease;
+  }
+  
+  .categoryCard p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  .feedbackColumns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  
+  .feedbackSection ul,
+  .nextStepsCard ul {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  
+  .nextStepsCard {
+    margin-top: 24px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background: var(--card-bg);
+  }
+  
+  .feedbackActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  
+  .primaryButton,
+  .secondaryButton,
+  .emptyState button {
+    padding: 11px 18px;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  
+  .primaryButton {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: white;
+  }
+  
+  .secondaryButton,
+  .emptyState button {
+    background: var(--card-bg);
+    color: var(--text-primary);
+  }
+  
+  .emptyState {
+    max-width: 560px;
+    margin: 100px auto;
+    padding: 32px;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background: var(--card-bg);
+    text-align: center;
+  }
+  
+  .emptyState p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  
+  @media (max-width: 700px) {
+    .feedbackPage {
+      padding: 24px 16px;
+    }
+  
+    .scoreCard {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .categoryGrid,
+    .feedbackColumns {
+      grid-template-columns: 1fr;
+    }
+  
+    .feedbackActions {
+      flex-direction: column-reverse;
+    }
+  
+    .primaryButton,
+    .secondaryButton {
+      width: 100%;
+    }
+  }
+  

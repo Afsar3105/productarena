@@ -1,0 +1,503 @@
+.page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px;
+    color: var(--text-primary, #f5f8fc);
+  }
+  
+  .header {
+    margin-bottom: 30px;
+  }
+  
+  .eyebrow {
+    color: var(--accent, #5aa9e6);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+  
+  .header h1 {
+    margin: 10px 0;
+    color: var(--text-primary, #f5f8fc);
+    font-size: clamp(28px, 4vw, 40px);
+    letter-spacing: -0.04em;
+  }
+  
+  .header p {
+    margin: 0;
+    color: var(--text-secondary, #91a1b5);
+    line-height: 1.6;
+  }
+  
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+  
+  .statCard,
+  .stateCard,
+  .resultCard {
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.07));
+    border-radius: 18px;
+    background: var(--card-bg, rgba(255, 255, 255, 0.025));
+    color: var(--text-primary, #f5f8fc);
+  }
+  
+  .statCard {
+    padding: 22px;
+  }
+  
+  .statCard span {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 13px;
+  }
+  
+  .statCard strong {
+    font-size: 32px;
+    letter-spacing: -0.04em;
+  }
+  
+  .statCard small {
+    margin-left: 4px;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .historySection {
+    margin-top: 12px;
+  }
+  
+  .sectionHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  
+  .sectionHeading h2 {
+    margin: 0;
+    color: var(--text-primary, #f5f8fc);
+    font-size: 21px;
+  }
+  
+  .sectionHeading span {
+    color: var(--text-secondary, #91a1b5);
+    font-size: 13px;
+  }
+  
+  .historyList {
+    display: grid;
+    gap: 14px;
+  }
+  
+  .resultCard {
+    padding: 22px;
+  }
+  
+  .resultMain {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .resultMain h3 {
+    margin: 0 0 8px;
+    color: var(--text-primary, #f5f8fc);
+    font-size: 17px;
+  }
+  
+  .resultMain p {
+    margin: 0;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 13px;
+  }
+  
+  .score {
+    display: flex;
+    flex-shrink: 0;
+    align-items: baseline;
+    gap: 4px;
+  }
+  
+  .score strong {
+    color: var(--accent, #5aa9e6);
+    font-size: 27px;
+  }
+  
+  .score span {
+    color: var(--text-secondary, #91a1b5);
+    font-size: 12px;
+  }
+  
+  .summary {
+    margin: 18px 0 0;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  
+  .nextStep {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.06));
+    border-radius: 12px;
+    background: var(--accent-soft, rgba(90, 169, 230, 0.12));
+  }
+  
+  .nextStep strong {
+    color: var(--accent, #5aa9e6);
+    font-size: 12px;
+  }
+  
+  .nextStep p {
+    margin: 6px 0 0;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  .stateCard {
+    padding: 28px;
+  }
+  
+  .stateCard h2 {
+    margin: 0 0 10px;
+    color: var(--text-primary, #f5f8fc);
+    font-size: 20px;
+  }
+  
+  .stateCard p {
+    margin: 0;
+    color: var(--text-secondary, #91a1b5);
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 700px) {
+    .page {
+      padding: 24px 18px;
+    }
+  
+    .stats {
+      grid-template-columns: 1fr;
+    }
+  
+    .statCard,
+    .resultCard {
+      padding: 18px;
+    }
+  }
+
+
+
+
+
+
+
+
+  .feedbackToggle {
+    margin-top: 18px;
+    padding: 9px 14px;
+    border: 1px solid var(--border-color, rgba(255, 255, 255, 0.12));
+    border-radius: 10px;
+    background: var(--accent-soft, rgba(90, 169, 230, 0.1));
+    color: var(--accent, #5aa9e6);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 160ms ease, border-color 160ms ease;
+  }
+  
+  .feedbackToggle:hover {
+    border-color: var(--accent, #5aa9e6);
+    background: var(--accent-soft, rgba(90, 169, 230, 0.16));
+  }
+  
+  .fullFeedback {
+    margin-top: 22px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border-color, rgba(255, 255, 255, 0.1));
+  }
+  
+  .detailSection + .detailSection {
+    margin-top: 22px;
+  }
+  
+  .detailSection h4 {
+    margin: 0 0 14px;
+    color: var(--text-primary, #f5f8fc);
+    font-size: 15px;
+  }
+  
+  .categoryList {
+    display: grid;
+    gap: 16px;
+  }
+  
+  .categoryItem {
+    min-width: 0;
+  }
+  
+  .categoryHeading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+    color: var(--text-primary, #f5f8fc);
+    font-size: 13px;
+  }
+  
+  .categoryHeading span {
+    color: var(--accent, #5aa9e6);
+    white-space: nowrap;
+  }
+  
+  .categoryTrack {
+    height: 6px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--border-color, rgba(128, 140, 160, 0.2));
+  }
+  
+  .categoryFill {
+    height: 100%;
+    border-radius: inherit;
+    background: var(--accent, #5aa9e6);
+  }
+  
+  .categoryItem p {
+    margin: 8px 0 0;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  
+  .feedbackDetailGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+  }
+  
+  .detailSection ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--text-secondary, #91a1b5);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  
+  .detailSection li + li {
+    margin-top: 8px;
+  }
+  
+  @media (max-width: 700px) {
+    .feedbackDetailGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+
+
+
+
+
+
+
+
+  .trendsSection {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .trendCard {
+    min-width: 0;
+    padding: 1.25rem;
+    border: 1px solid var(--border, rgba(128, 128, 128, 0.2));
+    border-radius: 1rem;
+    background: var(--card, rgba(128, 128, 128, 0.06));
+  }
+  
+  .trendCardHeading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .trendCardHeading h3 {
+    margin: 0;
+  }
+  
+  .trendCardHeading p {
+    margin: 0.35rem 0 0;
+    color: var(--muted, #888);
+    font-size: 0.9rem;
+  }
+  
+  .trendCardHeading > strong {
+    flex-shrink: 0;
+    color: var(--muted, #888);
+    font-size: 0.85rem;
+  }
+  
+  .scoreChart {
+    display: flex;
+    align-items: stretch;
+    gap: 0.75rem;
+    height: 220px;
+    padding: 0.5rem 0.25rem 0;
+    overflow-x: auto;
+  }
+  
+  .chartColumn {
+    display: flex;
+    flex: 1 0 34px;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4rem;
+    min-width: 34px;
+  }
+  
+  .chartScore {
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  
+  .chartTrack {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    border-radius: 0.4rem 0.4rem 0 0;
+    background: var(--track, rgba(128, 128, 128, 0.12));
+    overflow: hidden;
+  }
+  
+  .chartBar {
+    width: min(100%, 36px);
+    min-height: 3px;
+    border-radius: 0.4rem 0.4rem 0 0;
+    background: var(--accent, #777);
+    transition: height 250ms ease;
+  }
+  
+  .chartAttempt {
+    color: var(--muted, #888);
+    font-size: 0.75rem;
+  }
+  
+  .chartLegend {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 0.75rem;
+    color: var(--muted, #888);
+    font-size: 0.75rem;
+  }
+  
+  .skillHighlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .skillHighlights > div {
+    display: grid;
+    gap: 0.35rem;
+    min-width: 0;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: var(--track, rgba(128, 128, 128, 0.1));
+  }
+  
+  .skillHighlights span {
+    color: var(--muted, #888);
+    font-size: 0.8rem;
+  }
+  
+  .skillHighlights strong {
+    overflow-wrap: anywhere;
+  }
+  
+  .skillHighlights b {
+    font-size: 1.15rem;
+  }
+  
+  .skillList {
+    display: grid;
+    gap: 1rem;
+  }
+  
+  .skillItem {
+    display: grid;
+    gap: 0.45rem;
+  }
+  
+  .skillHeading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .skillHeading strong {
+    overflow-wrap: anywhere;
+  }
+  
+  .skillHeading span {
+    flex-shrink: 0;
+    font-weight: 600;
+  }
+  
+  .skillHeading small {
+    color: var(--muted, #888);
+    font-weight: 400;
+  }
+  
+  .skillTrack {
+    height: 0.55rem;
+    border-radius: 999px;
+    background: var(--track, rgba(128, 128, 128, 0.12));
+    overflow: hidden;
+  }
+  
+  .skillFill {
+    height: 100%;
+    border-radius: inherit;
+    background: var(--accent, #777);
+    transition: width 250ms ease;
+  }
+  
+  .trendEmpty {
+    margin: 0;
+    color: var(--muted, #888);
+  }
+  
+  @media (max-width: 600px) {
+    .trendCard {
+      padding: 1rem;
+    }
+  
+    .skillHighlights {
+      grid-template-columns: 1fr;
+    }
+  
+    .chartLegend {
+      font-size: 0.7rem;
+    }
+  }
