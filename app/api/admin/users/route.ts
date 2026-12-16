@@ -1,9 +1,11 @@
 
 import { NextResponse } from "next/server";
+import { connection } from "next/server";
 import { getAdminUser } from "../../../../lib/admin-auth";
 import { supabaseAdmin } from "../../../../lib/supabase-admin";
 
 export async function GET() {
+  await connection();
   try {
     // Verify owner access before retrieving any admin data.
     const adminUser = await getAdminUser();

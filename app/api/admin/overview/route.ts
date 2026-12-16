@@ -1,11 +1,11 @@
-
-import { NextResponse } from "next/server";
+import { NextResponse, connection } from "next/server";
 import { getAdminUser } from "../../../../lib/admin-auth";
 import { supabaseAdmin } from "../../../../lib/supabase-admin";
 
 const PAGE_SIZE = 1000;
 
 export async function GET() {
+  await connection();
   try {
     // Verify owner access first.
     const admin = await getAdminUser();
